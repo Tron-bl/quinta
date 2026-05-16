@@ -1,0 +1,24 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  background-color: midnightblue
+}
+
+.uno {
+    height: 200px;
+    background-color:mediumpurple;
+}
+.dos {
+    height: 200px;
+    background-color: blue;
+}
+.tres {
+    height: 200px;
+    background-color: currentColor
+}
+ .caja1 {
+    height: 700px;
+    background-color: cornflowerblue ;
+    border: 2px solid black;
+ }
